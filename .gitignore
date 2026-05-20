@@ -1,16 +1,15 @@
-venv/
 .venv/
+venv/
 env/
-bin/
-include/
-lib/
-share/
-
-listim.csv
-resum.csv
-*.csv
-
-.streamlit/
-.streamlit/config.toml
 
 __pycache__/
+*.pyc
+
+.idea/
+.streamlit/
+
+Chestii/
+outputs/
+Poze/
+
+*.log
